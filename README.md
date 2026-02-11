@@ -1,4 +1,4 @@
-# 🚀 30 Days Web Development Challenge
+Web Development day 2
 
 ## 📅 Day 2 – CSS Practice (Start 2)
 
